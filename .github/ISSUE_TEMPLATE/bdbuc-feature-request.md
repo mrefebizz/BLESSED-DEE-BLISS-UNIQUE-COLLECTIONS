@@ -1,9 +1,9 @@
 ---
-name: Feature request
+name: BdBUC Feature request
 about: Suggest an idea for this project
-title: ''
-labels: ''
-assignees: ''
+title: 'BdBUC Bug '
+labels: bug
+assignees: BdBefebliss
 
 ---
 
